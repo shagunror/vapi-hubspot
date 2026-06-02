@@ -15,7 +15,7 @@ const calendar = google.calendar({
   auth
 });
 
-const CALENDAR_ID = "315897766f8626e2b2ce435b6391cf096cb846a109020b0363ee78e56f6b0585@group.calendar.google.com";
+const CALENDAR_ID = process.env.CALENDAR_ID;
 
 app.post("/bookAppointment", async (req, res) => {
   try {
